@@ -1,0 +1,7 @@
+obj/
+tcp_server
+tcp_server_san
+.vscode/
+*.swp
+*.swo
+.DS_Store
